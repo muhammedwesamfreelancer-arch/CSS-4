@@ -1,0 +1,38 @@
+/* Common CSS Code */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul,ol{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Common CSS Code */
+
+
+/* NavBar CSS Srart */
+nav{
+    background: blue;
+    padding: 15px 0;
+}
+nav ul li{
+    display: inline-block;
+    padding: 0 5px;
+}
+
+nav ul li a{
+    color: white;
+    font-size: 14px;
+}
+/* NavBar CSS End */
